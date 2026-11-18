@@ -1,0 +1,562 @@
+<!doctype html>
+<html lang="es">
+    <head>
+        <meta charset="utf-8" />
+        <meta
+            http-equiv="Content-Security-Policy"
+            content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://cic.tenerife.es https://cdn.skylinewebcams.com https://camaranew.laspalmasgc.es https://etraffic.dgt.es http://mct.gencat.cat http://www.bcn.cat https://emap.terrassa.cat https://imgs.mobilitat.ad https://s3-eu-west-1.amazonaws.com https://cwwp2.dot.ca.gov; media-src https: blob:; connect-src 'self' https://api.windy.com https://ipinfo.io https://ipwho.is; frame-src https://www.youtube-nocookie.com https://player.twitch.tv https://www.youtube.com https://www.windy.com https://embed.windy.com; font-src 'self' data:; worker-src 'self' blob: https:; object-src 'none'; base-uri 'self'; form-action 'self'"
+        />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta name="color-scheme" content="dark" />
+        <meta name="theme-color" content="#070b10" />
+        <title>Centro de control · España</title>
+        <meta
+            name="description"
+            content="Muro de cámaras en mosaico de España: Canarias, Ceuta, Melilla, península y Baleares. Calles, plazas, playas, puertos, pueblos y carreteras. Sin vista única ni mapa principal."
+        />
+        <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+        <link rel="stylesheet" href="./css/control.css?v=20261102d" />
+        <script type="module" src="./js/main.js?v=20261102d"></script>
+    </head>
+    <body>
+        <a class="cc-skip" href="#cc-main">Saltar al mosaico</a>
+
+        <header class="cc-header">
+            <div class="cc-brand">
+                <span class="cc-brand-mark" aria-hidden="true">
+                    <span></span><span></span><span></span><span></span>
+                </span>
+                <div class="cc-brand-text">
+                    <h1>Centro de control</h1>
+                    <p>Muro de cámaras · España</p>
+                </div>
+            </div>
+
+            <div class="cc-scope-wrap">
+                <span class="cc-label">Ámbito geográfico</span>
+                <div
+                    id="cc-scope-cascade"
+                    class="cc-scope-cascade"
+                    role="group"
+                    aria-label="Ámbito geográfico"
+                >
+                    <select
+                        id="cc-scope-country"
+                        class="cc-select cc-select-compact"
+                        aria-label="País"
+                    ></select>
+                    <select
+                        id="cc-scope-region"
+                        class="cc-select cc-select-compact"
+                        aria-label="Región"
+                    ></select>
+                    <select
+                        id="cc-scope-province"
+                        class="cc-select cc-select-compact"
+                        aria-label="Provincia"
+                    ></select>
+                    <select
+                        id="cc-scope-island"
+                        class="cc-select cc-select-compact"
+                        aria-label="Isla"
+                    ></select>
+                </div>
+            </div>
+
+            <div class="cc-header-right">
+                <span id="cc-phase" class="cc-phase">Fase 6 · España + muestra internacional</span>
+                <time id="cc-clock" class="cc-clock" title="Hora de Canarias">--:--:--</time>
+                <span id="cc-date" class="cc-date">—</span>
+                <span class="cc-build" title="Canarias Camera Control · build 2026-11-02"
+                    >v0.24</span
+                >
+            </div>
+        </header>
+
+        <div class="cc-toolbar">
+            <div class="cc-search-wrap">
+                <svg class="cc-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <circle cx="11" cy="11" r="7"></circle>
+                    <path d="m16.5 16.5 4 4"></path>
+                </svg>
+                <input
+                    id="cc-search"
+                    class="cc-search"
+                    type="search"
+                    placeholder="Buscar cámara, lugar o municipio…"
+                    aria-label="Buscar cámara, lugar o municipio"
+                    autocomplete="off"
+                />
+            </div>
+
+            <div id="cc-zones" class="cc-chips" role="group" aria-label="Filtrar por zona"></div>
+
+            <div class="cc-controls">
+                <button
+                    id="cc-refresh"
+                    class="cc-btn cc-icon-btn"
+                    type="button"
+                    title="Actualizar ahora"
+                >
+                    <svg class="cc-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                        <path d="M20 11a8 8 0 1 0-2.3 6.7"></path>
+                        <path d="M20 4v7h-7"></path>
+                    </svg>
+                    <span class="cc-sr-only">Actualizar ahora</span>
+                </button>
+
+                <button
+                    id="cc-reset"
+                    class="cc-btn cc-icon-btn"
+                    type="button"
+                    title="Restablecer la vista"
+                    hidden
+                >
+                    <svg class="cc-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                        <path d="M3 12a9 9 0 1 0 2.6-6.4"></path>
+                        <path d="M3 4v5h5"></path>
+                    </svg>
+                    <span class="cc-sr-only">Restablecer la vista</span>
+                </button>
+
+                <button
+                    id="cc-locate"
+                    class="cc-btn cc-icon-btn"
+                    type="button"
+                    title="Cámaras cerca de mí"
+                >
+                    <svg class="cc-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                        <circle cx="12" cy="12" r="7"></circle>
+                        <circle cx="12" cy="12" r="2"></circle>
+                        <path d="M12 2v3M12 19v3M2 12h3M19 12h3"></path>
+                    </svg>
+                    <span class="cc-sr-only">Cámaras cerca de mí</span>
+                </button>
+
+                <button
+                    id="cc-pause"
+                    class="cc-btn"
+                    type="button"
+                    aria-pressed="false"
+                    title="Pausar la actualización"
+                >
+                    <svg class="cc-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                        <path d="M8 5v14M16 5v14"></path>
+                    </svg>
+                    <span>Pausar</span>
+                </button>
+
+                <label class="cc-type-wrap">
+                    <span class="cc-sr-only">Filtrar por tipo de lugar</span>
+                    <select id="cc-type" class="cc-select cc-select-compact"></select>
+                </label>
+
+                <label class="cc-source-wrap">
+                    <span class="cc-sr-only">Filtrar por fuente</span>
+                    <select id="cc-source" class="cc-select cc-select-compact"></select>
+                </label>
+
+                <label class="cc-interval-wrap">
+                    <span class="cc-sr-only">Intervalo de refresco</span>
+                    <select id="cc-interval" class="cc-select cc-select-compact"></select>
+                </label>
+
+                <button
+                    id="cc-select-all"
+                    class="cc-btn"
+                    type="button"
+                    aria-pressed="false"
+                    title="Seleccionar todas las cámaras del ámbito actual"
+                >
+                    Todas las cámaras
+                </button>
+
+                <button id="cc-cameras" class="cc-btn cc-btn-primary" type="button">
+                    <svg class="cc-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                        <rect x="3" y="3" width="7" height="7" rx="1"></rect>
+                        <rect x="14" y="3" width="7" height="7" rx="1"></rect>
+                        <rect x="3" y="14" width="7" height="7" rx="1"></rect>
+                        <rect x="14" y="14" width="7" height="7" rx="1"></rect>
+                    </svg>
+                    <span>Cámaras</span>
+                </button>
+
+                <button
+                    id="cc-fullscreen"
+                    class="cc-btn cc-icon-btn cc-fs-btn"
+                    type="button"
+                    aria-pressed="false"
+                    title="Pantalla completa"
+                >
+                    <svg
+                        class="cc-icon cc-icon-enter"
+                        viewBox="0 0 24 24"
+                        aria-hidden="true"
+                        focusable="false"
+                    >
+                        <path d="M8 3H3v5M16 3h5v5M21 16v5h-5M3 16v5h5"></path>
+                    </svg>
+                    <svg
+                        class="cc-icon cc-icon-exit"
+                        viewBox="0 0 24 24"
+                        aria-hidden="true"
+                        focusable="false"
+                    >
+                        <path d="M3 8h5V3M21 8h-5V3M16 21v-5h5M8 21v-5H3"></path>
+                    </svg>
+                    <span class="cc-sr-only">Pantalla completa</span>
+                </button>
+
+                <button
+                    id="cc-share"
+                    class="cc-btn cc-icon-btn"
+                    type="button"
+                    title="Copiar un enlace con esta vista"
+                >
+                    <svg class="cc-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                        <path d="M10 13a5 5 0 0 0 7 0l2-2a5 5 0 0 0-7-7l-1 1"></path>
+                        <path d="M14 11a5 5 0 0 0-7 0l-2 2a5 5 0 0 0 7 7l1-1"></path>
+                    </svg>
+                    <span class="cc-sr-only">Copiar enlace de la vista</span>
+                </button>
+
+                <button
+                    id="cc-sources"
+                    class="cc-btn cc-icon-btn"
+                    type="button"
+                    title="Fuentes de cámaras y clave de Windy"
+                >
+                    <svg class="cc-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                        <path d="M4 6h16M4 12h16M4 18h16"></path>
+                        <circle cx="8" cy="6" r="2"></circle>
+                        <circle cx="16" cy="12" r="2"></circle>
+                        <circle cx="10" cy="18" r="2"></circle>
+                    </svg>
+                    <span class="cc-sr-only">Fuentes de cámaras</span>
+                </button>
+
+                <button
+                    id="cc-info"
+                    class="cc-btn cc-icon-btn"
+                    type="button"
+                    title="Información del proyecto"
+                >
+                    <svg class="cc-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                        <circle cx="12" cy="12" r="9"></circle>
+                        <path d="M12 11v6"></path>
+                        <path d="M12 7h.01"></path>
+                    </svg>
+                    <span class="cc-sr-only">Información del proyecto</span>
+                </button>
+            </div>
+        </div>
+
+        <div id="cc-offline" class="cc-offline" role="status" hidden>
+            Sin conexión: las cámaras se actualizarán cuando vuelva la red.
+        </div>
+
+        <div id="cc-notice" class="cc-notice" role="status" aria-live="polite" hidden>
+            <span id="cc-notice-text"></span>
+            <button id="cc-notice-action" class="cc-btn cc-btn-sm" type="button" hidden></button>
+        </div>
+
+        <div
+            id="cc-scope-cards"
+            class="cc-scope-cards"
+            role="navigation"
+            aria-label="Explorar ámbitos"
+            hidden
+        ></div>
+
+        <main id="cc-main" class="cc-main" aria-label="Mosaico de cámaras de seguridad">
+            <div id="cc-wall" class="cc-wall">
+                <div id="cc-grid" class="cc-grid" role="list" aria-label="Cámaras en mosaico"></div>
+
+                <div id="cc-empty" class="cc-empty" hidden>
+                    <span class="cc-empty-icon" aria-hidden="true">▦</span>
+                    <h2 id="cc-empty-title">Sin cámaras</h2>
+                    <p id="cc-empty-body"></p>
+                    <div class="cc-empty-actions">
+                        <button id="cc-empty-drawer" class="cc-btn cc-btn-primary" type="button">
+                            Elegir cámaras
+                        </button>
+                        <button id="cc-empty-reset" class="cc-btn" type="button">
+                            Restablecer filtros
+                        </button>
+                    </div>
+                </div>
+
+                <div id="cc-fatal" class="cc-empty" role="alert" hidden>
+                    <span class="cc-empty-icon" aria-hidden="true">!</span>
+                    <h2>No se pudo cargar el catálogo</h2>
+                    <p id="cc-fatal-body"></p>
+                    <div class="cc-empty-actions">
+                        <button id="cc-fatal-retry" class="cc-btn cc-btn-primary" type="button">
+                            Reintentar
+                        </button>
+                    </div>
+                </div>
+
+                <div id="cc-loading" class="cc-loading" role="status">
+                    <span class="cc-spinner" aria-hidden="true"></span>
+                    <p>Cargando catálogo de cámaras…</p>
+                </div>
+            </div>
+        </main>
+
+        <footer class="cc-statusbar">
+            <span id="cc-stat-visible">0 de 0 cámaras</span>
+            <span id="cc-stat-status">Sin imágenes todavía</span>
+            <span id="cc-stat-health" class="cc-stat-health">—</span>
+            <span id="cc-stat-updated">Sin imágenes todavía</span>
+            <span id="cc-stat-source" class="cc-stat-source"
+                >Fuente: CIC + Las Palmas + DGT + Skyline + YouTube</span
+            >
+        </footer>
+
+        <div id="cc-drawer-backdrop" class="cc-drawer-backdrop" aria-hidden="true" hidden></div>
+        <aside
+            id="cc-drawer"
+            class="cc-drawer"
+            role="dialog"
+            aria-modal="true"
+            aria-hidden="true"
+            aria-labelledby="cc-drawer-title"
+        >
+            <div class="cc-drawer-header">
+                <div>
+                    <h2 id="cc-drawer-title">Selección de cámaras</h2>
+                    <p id="cc-drawer-count" class="cc-drawer-subtitle">0 de 0 seleccionadas</p>
+                </div>
+                <button
+                    id="cc-drawer-close"
+                    class="cc-btn cc-icon-btn"
+                    type="button"
+                    title="Cerrar la selección"
+                >
+                    <svg class="cc-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                        <path d="M6 6l12 12M18 6 6 18"></path>
+                    </svg>
+                    <span class="cc-sr-only">Cerrar</span>
+                </button>
+            </div>
+
+            <div class="cc-drawer-tools">
+                <input
+                    id="cc-drawer-search"
+                    class="cc-search"
+                    type="search"
+                    placeholder="Filtrar la lista…"
+                    aria-label="Filtrar la lista de cámaras"
+                    autocomplete="off"
+                />
+                <div class="cc-drawer-bulk">
+                    <button id="cc-drawer-all" class="cc-btn cc-btn-sm" type="button">Todas</button>
+                    <button id="cc-drawer-priority" class="cc-btn cc-btn-sm" type="button">
+                        Prioritarias
+                    </button>
+                    <button id="cc-drawer-invert" class="cc-btn cc-btn-sm" type="button">
+                        Invertir
+                    </button>
+                    <button id="cc-drawer-none" class="cc-btn cc-btn-sm" type="button">
+                        Ninguna
+                    </button>
+                </div>
+            </div>
+
+            <div id="cc-drawer-list" class="cc-drawer-list"></div>
+
+            <p class="cc-drawer-note">
+                La selección se guarda en este navegador. Las cámaras fuera del ámbito activo
+                aparecen atenuadas; no se ingestan hasta que la fase lo permita.
+            </p>
+        </aside>
+
+        <dialog id="cc-sources-dialog" class="cc-dialog" aria-labelledby="cc-sources-title">
+            <div class="cc-dialog-body">
+                <h2 id="cc-sources-title">Fuentes de cámaras</h2>
+                <p>
+                    Windy.com publica webcams mediante una API que necesita una clave. Pega la tuya
+                    aquí: se guarda solo en este navegador y nunca se envía a este proyecto ni se
+                    escribe en el repositorio.
+                </p>
+                <label class="cc-dialog-label" for="cc-windy-key">Clave de API de Windy</label>
+                <input
+                    id="cc-windy-key"
+                    class="cc-search"
+                    type="password"
+                    placeholder="x-windy-api-key"
+                    autocomplete="off"
+                    spellcheck="false"
+                />
+                <p id="cc-windy-status" class="cc-dialog-status" role="status" aria-live="polite">
+                    Sin clave configurada.
+                </p>
+                <div class="cc-dialog-actions">
+                    <button id="cc-windy-save" class="cc-btn cc-btn-primary" type="button">
+                        Guardar y cargar
+                    </button>
+                    <button id="cc-windy-clear" class="cc-btn" type="button">Quitar clave</button>
+                    <button id="cc-sources-close" class="cc-btn" type="button">Cerrar</button>
+                </div>
+                <p class="cc-dialog-note">
+                    La clave se usa directamente desde el navegador contra
+                    <code>api.windy.com</code>. Si publicas esta app, pon un proxy en lugar de
+                    repartir tu clave.
+                    <a href="https://api.windy.com/keys" target="_blank" rel="noopener noreferrer"
+                        >Obtener una clave</a
+                    >.
+                </p>
+            </div>
+        </dialog>
+
+        <dialog
+            id="cc-info-dialog"
+            class="cc-dialog cc-dialog-wide"
+            aria-labelledby="cc-info-title"
+        >
+            <div class="cc-dialog-body">
+                <h2 id="cc-info-title">Información del proyecto</h2>
+                <div class="cc-info-scroll">
+                    <h3>Qué es</h3>
+                    <p>
+                        Un muro de cámaras públicas de España (Canarias, península, Baleares, Ceuta
+                        y Melilla) más una muestra de Andorra, Londres y California: calles, plazas,
+                        playas, puertos, montañas, aeropuertos y carreteras. La vista es siempre un
+                        mosaico; no hay mapa ni vista única permanente.
+                    </p>
+                    <h3>Quiénes somos</h3>
+                    <p>
+                        Proyecto personal y sin ánimo de lucro. No está afiliado al Cabildo de
+                        Tenerife, a la DGT, a la Generalitat de Cataluña, al Ayuntamiento de
+                        Barcelona, al Ayuntamiento de Terrassa, al Ayuntamiento de Las Palmas de
+                        Gran Canaria, al Govern d'Andorra, a Transport for London, a Caltrans, a
+                        CanariasLife, a SkylineWebcams, a Windy.com ni a los canales de YouTube
+                        enlazados.
+                    </p>
+                    <h3>Tecnologías</h3>
+                    <p>
+                        HTML, CSS y JavaScript sin framework, con módulos ES nativos. Tests con
+                        <code>node --test</code>, comprobación de fuentes con Node y servidor
+                        estático local en Python (<code>tools/serve.py</code>). Sin backend, sin
+                        base de datos y sin cookies de analítica.
+                    </p>
+                    <h3>Fuentes</h3>
+                    <p>
+                        CIC Tenerife (Cabildo), DGT, SCT y ayuntamientos de Barcelona y Terrassa,
+                        Ayuntamiento de Las Palmas de Gran Canaria, Mobilitat.ad (Andorra), TfL
+                        JamCams (Londres), Caltrans (California), fotogramas públicos de
+                        CanariasLife/SkylineWebcams, siete directos de YouTube y, opcionalmente, la
+                        API de webcams de Windy.com con una clave que pones tú.
+                    </p>
+                    <h3>Privacidad</h3>
+                    <p>
+                        La selección, los filtros y la clave de Windy se guardan solo en el
+                        <code>localStorage</code> de este navegador. La clave de Windy no se envía a
+                        este proyecto: se usa directamente contra <code>api.windy.com</code>. Para
+                        elegir cámaras cercanas se usa tu posición si ya diste permiso de GPS; si
+                        no, se consulta <code>ipinfo.io</code> (con <code>ipwho.is</code> como
+                        respaldo) con la IP pública. No se guarda la IP, solo el ámbito aproximado
+                        durante 6 h. No hay cuentas ni seguimiento.
+                    </p>
+                    <h3>Aviso</h3>
+                    <p>
+                        Las imágenes pertenecen a sus fuentes. Este proyecto no las redistribuye:
+                        enlaza y muestra las publicaciones originales. Consulta las condiciones de
+                        cada fuente antes de reutilizarlas.
+                    </p>
+                </div>
+                <div class="cc-dialog-actions">
+                    <button id="cc-info-close" class="cc-btn cc-btn-primary" type="button">
+                        Cerrar
+                    </button>
+                    <a
+                        class="cc-btn"
+                        href="https://api.windy.com/keys"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        >Clave de Windy</a
+                    >
+                </div>
+            </div>
+        </dialog>
+
+        <dialog id="cc-video-dialog" class="cc-video-dialog" aria-labelledby="cc-video-title">
+            <div class="cc-video-head">
+                <h2 id="cc-video-title">Vídeo</h2>
+                <div class="cc-video-actions">
+                    <button
+                        id="cc-video-refresh"
+                        class="cc-btn cc-icon-btn"
+                        type="button"
+                        title="Actualizar la imagen"
+                        aria-label="Actualizar la imagen"
+                        hidden
+                    >
+                        <svg
+                            class="cc-icon"
+                            viewBox="0 0 24 24"
+                            aria-hidden="true"
+                            focusable="false"
+                        >
+                            <path d="M20 11a8 8 0 1 0-2.3 6.7"></path>
+                            <path d="M20 4v7h-7"></path>
+                        </svg>
+                        <span class="cc-sr-only">Actualizar la imagen</span>
+                    </button>
+                    <button
+                        id="cc-video-fullscreen"
+                        class="cc-btn cc-icon-btn cc-fs-btn"
+                        type="button"
+                        aria-pressed="false"
+                        title="Pantalla completa"
+                    >
+                        <svg
+                            class="cc-icon cc-icon-enter"
+                            viewBox="0 0 24 24"
+                            aria-hidden="true"
+                            focusable="false"
+                        >
+                            <path d="M8 3H3v5M16 3h5v5M21 16v5h-5M3 16v5h5"></path>
+                        </svg>
+                        <svg
+                            class="cc-icon cc-icon-exit"
+                            viewBox="0 0 24 24"
+                            aria-hidden="true"
+                            focusable="false"
+                        >
+                            <path d="M3 8h5V3M21 8h-5V3M16 21v-5h5M8 21v-5H3"></path>
+                        </svg>
+                        <span class="cc-sr-only">Pantalla completa</span>
+                    </button>
+                    <button
+                        id="cc-video-close"
+                        class="cc-btn cc-icon-btn"
+                        type="button"
+                        title="Cerrar el vídeo"
+                    >
+                        <svg
+                            class="cc-icon"
+                            viewBox="0 0 24 24"
+                            aria-hidden="true"
+                            focusable="false"
+                        >
+                            <path d="M6 6l12 12M18 6 6 18"></path>
+                        </svg>
+                        <span class="cc-sr-only">Cerrar el vídeo</span>
+                    </button>
+                </div>
+            </div>
+            <div id="cc-video-body" class="cc-video-body"></div>
+            <p id="cc-video-meta" class="cc-video-meta"></p>
+        </dialog>
+
+        <div id="cc-toast" class="cc-toast" role="status" aria-live="polite"></div>
+
+        <noscript>
+            <div class="cc-noscript">
+                Este módulo necesita JavaScript para cargar el mosaico de cámaras.
+            </div>
+        </noscript>
+    </body>
+</html>

@@ -1,0 +1,16 @@
+{
+    "schemaVersion": 1,
+    "phase": 6,
+    "phaseLabel": "Fase 6 · España + muestra internacional",
+    "phaseDescription": "España completa más una muestra de Andorra, Londres y California.",
+    "ingestScope": "global",
+    "defaultScope": "es-cn-tf-tenerife",
+    "defaultRefreshMs": 15000,
+    "refreshOptionsMs": [5000, 10000, 15000, 30000, 60000, 120000],
+    "maxConcurrentLoads": 6,
+    "maxColumns": 8,
+    "minTileWidth": 140,
+    "maxTileWidth": 720,
+    "gridGapPx": 8,
+    "storageKey": "camera-wall:selection:v1"
+}

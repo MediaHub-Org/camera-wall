@@ -1,0 +1,24 @@
+{
+    "name": "camera-wall",
+    "version": "0.24.4",
+    "description": "Grid-only camera wall for Spain plus a small international sample: streets, squares, beaches, ports, towns and roads.",
+    "private": true,
+    "license": "MIT",
+    "scripts": {
+        "lint": "eslint .",
+        "lint:fix": "eslint . --fix",
+        "format": "prettier --write .",
+        "format:check": "prettier --check .",
+        "test": "node --test",
+        "typecheck": "tsc -p .",
+        "check:cameras": "node tools/check_snapshots.mjs",
+        "serve": "python3 tools/serve.py 8091 --host 0.0.0.0"
+    },
+    "devDependencies": {
+        "@eslint/js": "^9.0.0",
+        "eslint": "^9.0.0",
+        "globals": "^17.7.0",
+        "prettier": "^3.0.0",
+        "typescript": "^7.0.2"
+    }
+}

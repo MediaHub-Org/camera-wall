@@ -1,0 +1,1549 @@
+{
+    "schemaVersion": 1,
+    "regions": [
+        {
+            "id": "global",
+            "name": "Global",
+            "shortName": "Global",
+            "level": "global",
+            "parent": null,
+            "code": "001"
+        },
+        {
+            "id": "es",
+            "name": "España",
+            "shortName": "España",
+            "level": "country",
+            "parent": "global",
+            "code": "ES"
+        },
+        {
+            "id": "es-cn",
+            "name": "Canarias",
+            "shortName": "Canarias",
+            "level": "region",
+            "parent": "es",
+            "code": "ES-CN"
+        },
+        {
+            "id": "es-cn-tf",
+            "name": "Provincia de Santa Cruz de Tenerife",
+            "shortName": "Prov. S/C de Tenerife",
+            "level": "province",
+            "parent": "es-cn",
+            "code": "ES-TF"
+        },
+        {
+            "id": "es-cn-gc",
+            "name": "Provincia de Las Palmas",
+            "shortName": "Prov. Las Palmas",
+            "level": "province",
+            "parent": "es-cn",
+            "code": "ES-GC"
+        },
+        {
+            "id": "es-cn-tf-tenerife",
+            "name": "Isla de Tenerife",
+            "shortName": "Tenerife",
+            "level": "island",
+            "parent": "es-cn-tf",
+            "code": "ES-TF-TF"
+        },
+        {
+            "id": "es-cn-tf-lapalma",
+            "name": "Isla de La Palma",
+            "shortName": "La Palma",
+            "level": "island",
+            "parent": "es-cn-tf",
+            "code": "ES-TF-LP"
+        },
+        {
+            "id": "es-cn-tf-lagomera",
+            "name": "Isla de La Gomera",
+            "shortName": "La Gomera",
+            "level": "island",
+            "parent": "es-cn-tf",
+            "code": "ES-TF-LG"
+        },
+        {
+            "id": "es-cn-tf-elhierro",
+            "name": "Isla de El Hierro",
+            "shortName": "El Hierro",
+            "level": "island",
+            "parent": "es-cn-tf",
+            "code": "ES-TF-EH"
+        },
+        {
+            "id": "es-cn-gc-grancanaria",
+            "name": "Isla de Gran Canaria",
+            "shortName": "Gran Canaria",
+            "level": "island",
+            "parent": "es-cn-gc",
+            "code": "ES-GC-GC"
+        },
+        {
+            "id": "es-cn-tf-sct",
+            "name": "Santa Cruz de Tenerife",
+            "shortName": "Santa Cruz",
+            "level": "municipality",
+            "parent": "es-cn-tf-tenerife",
+            "code": "ES-TF-SCT",
+            "center": {
+                "lat": 28.4636,
+                "lng": -16.2518
+            }
+        },
+        {
+            "id": "es-cn-tf-ll",
+            "name": "San Cristóbal de La Laguna",
+            "shortName": "La Laguna",
+            "level": "municipality",
+            "parent": "es-cn-tf-tenerife",
+            "code": "ES-TF-LL",
+            "center": {
+                "lat": 28.4874,
+                "lng": -16.3159
+            }
+        },
+        {
+            "id": "es-cn-tf-arona",
+            "name": "Arona",
+            "shortName": "Arona",
+            "level": "municipality",
+            "parent": "es-cn-tf-tenerife",
+            "code": "ES-TF-AR",
+            "center": {
+                "lat": 28.0997,
+                "lng": -16.6812
+            }
+        },
+        {
+            "id": "es-cn-tf-candelaria",
+            "name": "Candelaria",
+            "shortName": "Candelaria",
+            "level": "municipality",
+            "parent": "es-cn-tf-tenerife",
+            "code": "ES-TF-CD",
+            "center": {
+                "lat": 28.3547,
+                "lng": -16.3711
+            }
+        },
+        {
+            "id": "es-cn-tf-puertodelacruz",
+            "name": "Puerto de la Cruz",
+            "shortName": "Puerto de la Cruz",
+            "level": "municipality",
+            "parent": "es-cn-tf-tenerife",
+            "code": "ES-TF-PC",
+            "center": {
+                "lat": 28.4131,
+                "lng": -16.5487
+            }
+        },
+        {
+            "id": "es-cn-gc-laspalmas",
+            "name": "Las Palmas de Gran Canaria",
+            "shortName": "Las Palmas",
+            "level": "municipality",
+            "parent": "es-cn-gc-grancanaria",
+            "code": "ES-GC-LP",
+            "center": {
+                "lat": 28.1235,
+                "lng": -15.4363
+            }
+        },
+        {
+            "id": "es-cn-tf-adeje",
+            "name": "Adeje",
+            "shortName": "Adeje",
+            "level": "municipality",
+            "parent": "es-cn-tf-tenerife",
+            "code": "ES-TF-AD",
+            "center": {
+                "lat": 28.1227,
+                "lng": -16.726
+            }
+        },
+        {
+            "id": "es-cn-tf-granadilla",
+            "name": "Granadilla de Abona",
+            "shortName": "Granadilla",
+            "level": "municipality",
+            "parent": "es-cn-tf-tenerife",
+            "code": "ES-TF-GR",
+            "center": {
+                "lat": 28.1191,
+                "lng": -16.577
+            }
+        },
+        {
+            "id": "es-cn-tf-laorotava",
+            "name": "La Orotava",
+            "shortName": "La Orotava",
+            "level": "municipality",
+            "parent": "es-cn-tf-tenerife",
+            "code": "ES-TF-OR",
+            "center": {
+                "lat": 28.3908,
+                "lng": -16.5231
+            }
+        },
+        {
+            "id": "es-cn-tf-buenavista",
+            "name": "Buenavista del Norte",
+            "shortName": "Buenavista",
+            "level": "municipality",
+            "parent": "es-cn-tf-tenerife",
+            "code": "ES-TF-BN",
+            "center": {
+                "lat": 28.3746,
+                "lng": -16.85
+            }
+        },
+        {
+            "id": "es-cn-tf-garachico",
+            "name": "Garachico",
+            "shortName": "Garachico",
+            "level": "municipality",
+            "parent": "es-cn-tf-tenerife",
+            "code": "ES-TF-GA",
+            "center": {
+                "lat": 28.3737,
+                "lng": -16.7634
+            }
+        },
+        {
+            "id": "es-cn-tf-sanmiguel",
+            "name": "San Miguel de Abona",
+            "shortName": "San Miguel",
+            "level": "municipality",
+            "parent": "es-cn-tf-tenerife",
+            "code": "ES-TF-SM",
+            "center": {
+                "lat": 28.0986,
+                "lng": -16.617
+            }
+        },
+        {
+            "id": "es-cn-tf-guiaisora",
+            "name": "Guía de Isora",
+            "shortName": "Guía de Isora",
+            "level": "municipality",
+            "parent": "es-cn-tf-tenerife",
+            "code": "ES-TF-GI",
+            "center": {
+                "lat": 28.2115,
+                "lng": -16.779
+            }
+        },
+        {
+            "id": "es-cn-tf-losrealejos",
+            "name": "Los Realejos",
+            "shortName": "Los Realejos",
+            "level": "municipality",
+            "parent": "es-cn-tf-tenerife",
+            "code": "ES-TF-LR",
+            "center": {
+                "lat": 28.3847,
+                "lng": -16.589
+            }
+        },
+        {
+            "id": "es-cn-tf-tacoronte",
+            "name": "Tacoronte",
+            "shortName": "Tacoronte",
+            "level": "municipality",
+            "parent": "es-cn-tf-tenerife",
+            "code": "ES-TF-TA",
+            "center": {
+                "lat": 28.4768,
+                "lng": -16.41
+            }
+        },
+        {
+            "id": "es-cn-tf-elsauzal",
+            "name": "El Sauzal",
+            "shortName": "El Sauzal",
+            "level": "municipality",
+            "parent": "es-cn-tf-tenerife",
+            "code": "ES-TF-SZ",
+            "center": {
+                "lat": 28.479,
+                "lng": -16.436
+            }
+        },
+        {
+            "id": "es-cn-tf-santiagodelteide",
+            "name": "Santiago del Teide",
+            "shortName": "Santiago del Teide",
+            "level": "municipality",
+            "parent": "es-cn-tf-tenerife",
+            "code": "ES-TF-ST",
+            "center": {
+                "lat": 28.296,
+                "lng": -16.816
+            }
+        },
+        {
+            "id": "es-cn-tf-lamatanza",
+            "name": "La Matanza de Acentejo",
+            "shortName": "La Matanza",
+            "level": "municipality",
+            "parent": "es-cn-tf-tenerife",
+            "code": "ES-TF-LM",
+            "center": {
+                "lat": 28.441,
+                "lng": -16.438
+            }
+        },
+        {
+            "id": "es-cn-tf-santausula",
+            "name": "Santa Úrsula",
+            "shortName": "Santa Úrsula",
+            "level": "municipality",
+            "parent": "es-cn-tf-tenerife",
+            "code": "ES-TF-SU",
+            "center": {
+                "lat": 28.426,
+                "lng": -16.491
+            }
+        },
+        {
+            "id": "es-cn-tf-icod",
+            "name": "Icod de los Vinos",
+            "shortName": "Icod",
+            "level": "municipality",
+            "parent": "es-cn-tf-tenerife",
+            "code": "ES-TF-IC",
+            "center": {
+                "lat": 28.367,
+                "lng": -16.718
+            }
+        },
+        {
+            "id": "es-cn-tf-eltanque",
+            "name": "El Tanque",
+            "shortName": "El Tanque",
+            "level": "municipality",
+            "parent": "es-cn-tf-tenerife",
+            "code": "ES-TF-ET",
+            "center": {
+                "lat": 28.359,
+                "lng": -16.779
+            }
+        },
+        {
+            "id": "es-cn-tf-elrosario",
+            "name": "El Rosario",
+            "shortName": "El Rosario",
+            "level": "municipality",
+            "parent": "es-cn-tf-tenerife",
+            "code": "ES-TF-ER",
+            "center": {
+                "lat": 28.447,
+                "lng": -16.343
+            }
+        },
+        {
+            "id": "es-cn-tf-guimar",
+            "name": "Güímar",
+            "shortName": "Güímar",
+            "level": "municipality",
+            "parent": "es-cn-tf-tenerife",
+            "code": "ES-TF-GU",
+            "center": {
+                "lat": 28.315,
+                "lng": -16.412
+            }
+        },
+        {
+            "id": "es-cn-tf-fasnia",
+            "name": "Fasnia",
+            "shortName": "Fasnia",
+            "level": "municipality",
+            "parent": "es-cn-tf-tenerife",
+            "code": "ES-TF-FS",
+            "center": {
+                "lat": 28.237,
+                "lng": -16.438
+            }
+        },
+        {
+            "id": "es-cn-gc-lanzarote",
+            "name": "Isla de Lanzarote",
+            "shortName": "Lanzarote",
+            "level": "island",
+            "parent": "es-cn-gc",
+            "code": "ES-GC-LZ",
+            "center": {
+                "lat": 29.0469,
+                "lng": -13.5899
+            }
+        },
+        {
+            "id": "es-cn-gc-fuerteventura",
+            "name": "Isla de Fuerteventura",
+            "shortName": "Fuerteventura",
+            "level": "island",
+            "parent": "es-cn-gc",
+            "code": "ES-GC-FV",
+            "center": {
+                "lat": 28.3587,
+                "lng": -14.0537
+            }
+        },
+        {
+            "id": "es-cn-gc-lagraciosa",
+            "name": "Isla de La Graciosa",
+            "shortName": "La Graciosa",
+            "level": "island",
+            "parent": "es-cn-gc",
+            "code": "ES-GC-LG",
+            "center": {
+                "lat": 29.25,
+                "lng": -13.51
+            }
+        },
+        {
+            "id": "es-cn-gc-telde",
+            "name": "Telde",
+            "shortName": "Telde",
+            "level": "municipality",
+            "parent": "es-cn-gc-grancanaria",
+            "code": "ES-GC-TE",
+            "center": {
+                "lat": 27.995,
+                "lng": -15.415
+            }
+        },
+        {
+            "id": "es-cn-gc-sanbartolome",
+            "name": "San Bartolomé de Tirajana",
+            "shortName": "San Bartolomé de Tirajana",
+            "level": "municipality",
+            "parent": "es-cn-gc-grancanaria",
+            "code": "ES-GC-SB",
+            "center": {
+                "lat": 27.77,
+                "lng": -15.57
+            }
+        },
+        {
+            "id": "es-cn-gc-mogan",
+            "name": "Mogán",
+            "shortName": "Mogán",
+            "level": "municipality",
+            "parent": "es-cn-gc-grancanaria",
+            "code": "ES-GC-MO",
+            "center": {
+                "lat": 27.78,
+                "lng": -15.71
+            }
+        },
+        {
+            "id": "es-cn-gc-santalucia",
+            "name": "Santa Lucía de Tirajana",
+            "shortName": "Santa Lucía de Tirajana",
+            "level": "municipality",
+            "parent": "es-cn-gc-grancanaria",
+            "code": "ES-GC-SL",
+            "center": {
+                "lat": 27.85,
+                "lng": -15.54
+            }
+        },
+        {
+            "id": "es-cn-gc-laoliva",
+            "name": "La Oliva",
+            "shortName": "La Oliva",
+            "level": "municipality",
+            "parent": "es-cn-gc-fuerteventura",
+            "code": "ES-GC-LO",
+            "center": {
+                "lat": 28.61,
+                "lng": -13.93
+            }
+        },
+        {
+            "id": "es-cn-gc-puertodelrosario",
+            "name": "Puerto del Rosario",
+            "shortName": "Puerto del Rosario",
+            "level": "municipality",
+            "parent": "es-cn-gc-fuerteventura",
+            "code": "ES-GC-PR",
+            "center": {
+                "lat": 28.5,
+                "lng": -13.86
+            }
+        },
+        {
+            "id": "es-cn-gc-arrecife",
+            "name": "Arrecife",
+            "shortName": "Arrecife",
+            "level": "municipality",
+            "parent": "es-cn-gc-lanzarote",
+            "code": "ES-GC-AR",
+            "center": {
+                "lat": 28.963,
+                "lng": -13.55
+            }
+        },
+        {
+            "id": "es-cn-gc-teguise",
+            "name": "Teguise",
+            "shortName": "Teguise",
+            "level": "municipality",
+            "parent": "es-cn-gc-lanzarote",
+            "code": "ES-GC-TG",
+            "center": {
+                "lat": 29.06,
+                "lng": -13.56
+            }
+        },
+        {
+            "id": "es-cn-gc-yaiza",
+            "name": "Yaiza",
+            "shortName": "Yaiza",
+            "level": "municipality",
+            "parent": "es-cn-gc-lanzarote",
+            "code": "ES-GC-YA",
+            "center": {
+                "lat": 28.86,
+                "lng": -13.77
+            }
+        },
+        {
+            "id": "es-cn-gc-tias",
+            "name": "Tías",
+            "shortName": "Tías",
+            "level": "municipality",
+            "parent": "es-cn-gc-lanzarote",
+            "code": "ES-GC-TI",
+            "center": {
+                "lat": 28.95,
+                "lng": -13.65
+            }
+        },
+        {
+            "id": "es-cn-gc-sanbartolomelz",
+            "name": "San Bartolomé (Lanzarote)",
+            "shortName": "San Bartolomé",
+            "level": "municipality",
+            "parent": "es-cn-gc-lanzarote",
+            "code": "ES-GC-SBL",
+            "center": {
+                "lat": 29,
+                "lng": -13.61
+            }
+        },
+        {
+            "id": "es-cn-tf-santacruzdelapalma",
+            "name": "Santa Cruz de La Palma",
+            "shortName": "Santa Cruz de La Palma",
+            "level": "municipality",
+            "parent": "es-cn-tf-lapalma",
+            "code": "ES-TF-SCP",
+            "center": {
+                "lat": 28.683,
+                "lng": -17.764
+            }
+        },
+        {
+            "id": "es-cn-tf-sanandresysauces",
+            "name": "San Andrés y Sauces",
+            "shortName": "San Andrés y Sauces",
+            "level": "municipality",
+            "parent": "es-cn-tf-lapalma",
+            "code": "ES-TF-SAS",
+            "center": {
+                "lat": 28.808,
+                "lng": -17.76
+            }
+        },
+        {
+            "id": "es-cn-tf-barlovento",
+            "name": "Barlovento",
+            "shortName": "Barlovento",
+            "level": "municipality",
+            "parent": "es-cn-tf-lapalma",
+            "code": "ES-TF-BA",
+            "center": {
+                "lat": 28.83,
+                "lng": -17.79
+            }
+        },
+        {
+            "id": "es-cn-tf-tazacorte",
+            "name": "Tazacorte",
+            "shortName": "Tazacorte",
+            "level": "municipality",
+            "parent": "es-cn-tf-lapalma",
+            "code": "ES-TF-TZ",
+            "center": {
+                "lat": 28.64,
+                "lng": -17.93
+            }
+        },
+        {
+            "id": "es-cn-tf-losllanos",
+            "name": "Los Llanos de Aridane",
+            "shortName": "Los Llanos",
+            "level": "municipality",
+            "parent": "es-cn-tf-lapalma",
+            "code": "ES-TF-LLA",
+            "center": {
+                "lat": 28.66,
+                "lng": -17.91
+            }
+        },
+        {
+            "id": "es-cn-tf-tijarafe",
+            "name": "Tijarafe",
+            "shortName": "Tijarafe",
+            "level": "municipality",
+            "parent": "es-cn-tf-lapalma",
+            "code": "ES-TF-TJ",
+            "center": {
+                "lat": 28.66,
+                "lng": -17.94
+            }
+        },
+        {
+            "id": "es-cn-tf-sansebastian",
+            "name": "San Sebastián de La Gomera",
+            "shortName": "San Sebastián",
+            "level": "municipality",
+            "parent": "es-cn-tf-lagomera",
+            "code": "ES-TF-SSG",
+            "center": {
+                "lat": 28.09,
+                "lng": -17.11
+            }
+        },
+        {
+            "id": "es-cn-tf-alajero",
+            "name": "Alajeró",
+            "shortName": "Alajeró",
+            "level": "municipality",
+            "parent": "es-cn-tf-lagomera",
+            "code": "ES-TF-AL",
+            "center": {
+                "lat": 28.03,
+                "lng": -17.2
+            }
+        },
+        {
+            "id": "es-cn-tf-lafrontera",
+            "name": "La Frontera",
+            "shortName": "La Frontera",
+            "level": "municipality",
+            "parent": "es-cn-tf-elhierro",
+            "code": "ES-TF-LF",
+            "center": {
+                "lat": 27.75,
+                "lng": -18
+            }
+        },
+        {
+            "id": "es-cn-tf-valverde",
+            "name": "Valverde",
+            "shortName": "Valverde",
+            "level": "municipality",
+            "parent": "es-cn-tf-elhierro",
+            "code": "ES-TF-VV",
+            "center": {
+                "lat": 27.81,
+                "lng": -17.92
+            }
+        },
+        {
+            "id": "es-cn-tf-elpinardehierro",
+            "name": "El Pinar",
+            "shortName": "El Pinar",
+            "level": "municipality",
+            "parent": "es-cn-tf-elhierro",
+            "code": "ES-TF-EP",
+            "center": {
+                "lat": 27.7,
+                "lng": -17.97
+            }
+        },
+        {
+            "id": "es-ce",
+            "name": "Ciudad Autónoma de Ceuta",
+            "shortName": "Ceuta",
+            "level": "region",
+            "parent": "es",
+            "code": "ES-CE",
+            "center": {
+                "lat": 35.8894,
+                "lng": -5.3213
+            }
+        },
+        {
+            "id": "es-ml",
+            "name": "Ciudad Autónoma de Melilla",
+            "shortName": "Melilla",
+            "level": "region",
+            "parent": "es",
+            "code": "ES-ML",
+            "center": {
+                "lat": 35.2923,
+                "lng": -2.9381
+            }
+        },
+        {
+            "id": "es-an",
+            "name": "Andalucía",
+            "shortName": "Andalucía",
+            "level": "region",
+            "parent": "es",
+            "code": "ES-AN",
+            "center": {
+                "lat": 37.00005461947368,
+                "lng": -4.39673760355981
+            }
+        },
+        {
+            "id": "es-ar",
+            "name": "Aragón",
+            "shortName": "Aragón",
+            "level": "region",
+            "parent": "es",
+            "code": "ES-AR",
+            "center": {
+                "lat": 41.72400387166708,
+                "lng": -0.7494849427553906
+            }
+        },
+        {
+            "id": "es-as",
+            "name": "Principado de Asturias",
+            "shortName": "Asturias",
+            "level": "region",
+            "parent": "es",
+            "code": "ES-AS",
+            "center": {
+                "lat": 43.32321784606062,
+                "lng": -5.785160531515152
+            }
+        },
+        {
+            "id": "es-ib",
+            "name": "Illes Balears",
+            "shortName": "Illes Balears",
+            "level": "region",
+            "parent": "es",
+            "code": "ES-IB",
+            "center": {
+                "lat": 40,
+                "lng": -3.7
+            }
+        },
+        {
+            "id": "es-cb",
+            "name": "Cantabria",
+            "shortName": "Cantabria",
+            "level": "region",
+            "parent": "es",
+            "code": "ES-CB",
+            "center": {
+                "lat": 43.320088387096796,
+                "lng": -3.8892442580645166
+            }
+        },
+        {
+            "id": "es-cl",
+            "name": "Castilla y León",
+            "shortName": "Castilla y León",
+            "level": "region",
+            "parent": "es",
+            "code": "ES-CL",
+            "center": {
+                "lat": 41.83671501510417,
+                "lng": -5.178796674411458
+            }
+        },
+        {
+            "id": "es-cm",
+            "name": "Castilla-La Mancha",
+            "shortName": "Castilla-La Mancha",
+            "level": "region",
+            "parent": "es",
+            "code": "ES-CM",
+            "center": {
+                "lat": 39.88399467765987,
+                "lng": -3.4368564100984837
+            }
+        },
+        {
+            "id": "es-ct",
+            "name": "Cataluña",
+            "shortName": "Cataluña",
+            "level": "region",
+            "parent": "es",
+            "code": "ES-CT",
+            "center": {
+                "lat": 41.6,
+                "lng": 1.6
+            }
+        },
+        {
+            "id": "es-vc",
+            "name": "Comunitat Valenciana",
+            "shortName": "Comunitat Valenciana",
+            "level": "region",
+            "parent": "es",
+            "code": "ES-VC",
+            "center": {
+                "lat": 39.03052343793445,
+                "lng": null
+            }
+        },
+        {
+            "id": "es-ex",
+            "name": "Extremadura",
+            "shortName": "Extremadura",
+            "level": "region",
+            "parent": "es",
+            "code": "ES-EX",
+            "center": {
+                "lat": 39.752674761904764,
+                "lng": -5.814792857142857
+            }
+        },
+        {
+            "id": "es-ga",
+            "name": "Galicia",
+            "shortName": "Galicia",
+            "level": "region",
+            "parent": "es",
+            "code": "ES-GA",
+            "center": {
+                "lat": 42.83314142954396,
+                "lng": -8.244896250811658
+            }
+        },
+        {
+            "id": "es-ri",
+            "name": "La Rioja",
+            "shortName": "La Rioja",
+            "level": "region",
+            "parent": "es",
+            "code": "ES-RI",
+            "center": {
+                "lat": 42.468367750000006,
+                "lng": -2.530803016666667
+            }
+        },
+        {
+            "id": "es-md",
+            "name": "Comunidad de Madrid",
+            "shortName": "Madrid",
+            "level": "region",
+            "parent": "es",
+            "code": "ES-MD",
+            "center": {
+                "lat": 40.45726880849595,
+                "lng": -3.7237898286602227
+            }
+        },
+        {
+            "id": "es-mc",
+            "name": "Región de Murcia",
+            "shortName": "Murcia",
+            "level": "region",
+            "parent": "es",
+            "code": "ES-MC",
+            "center": {
+                "lat": 37.90072411736842,
+                "lng": -1.3747880436842104
+            }
+        },
+        {
+            "id": "es-nc",
+            "name": "Comunidad Foral de Navarra",
+            "shortName": "Navarra",
+            "level": "region",
+            "parent": "es",
+            "code": "ES-NC",
+            "center": {
+                "lat": 42.087281233333336,
+                "lng": -1.7084135333333332
+            }
+        },
+        {
+            "id": "es-pv",
+            "name": "País Vasco",
+            "shortName": "País Vasco",
+            "level": "region",
+            "parent": "es",
+            "code": "ES-PV",
+            "center": {
+                "lat": 43.34406666666666,
+                "lng": -1.7667666666666666
+            }
+        },
+        {
+            "id": "es-ex-caceres",
+            "name": "Cáceres",
+            "shortName": "Cáceres",
+            "level": "province",
+            "parent": "es-ex",
+            "code": "ES-10",
+            "center": {
+                "lat": 39.752674761904764,
+                "lng": -5.814792857142857
+            }
+        },
+        {
+            "id": "es-an-cadiz",
+            "name": "Cádiz",
+            "shortName": "Cádiz",
+            "level": "province",
+            "parent": "es-an",
+            "code": "ES-11",
+            "center": {
+                "lat": 36.48102272125,
+                "lng": -5.8825247027500005
+            }
+        },
+        {
+            "id": "es-vc-castellon",
+            "name": "Castellón/Castelló",
+            "shortName": "Castellón",
+            "level": "province",
+            "parent": "es-vc",
+            "code": "ES-12",
+            "center": {
+                "lat": 40.0947758249145,
+                "lng": 0.04617604893165385
+            }
+        },
+        {
+            "id": "es-cm-ciudadreal",
+            "name": "Ciudad Real",
+            "shortName": "Ciudad Real",
+            "level": "province",
+            "parent": "es-cm",
+            "code": "ES-13",
+            "center": {
+                "lat": 38.7948119325,
+                "lng": -3.451882959375
+            }
+        },
+        {
+            "id": "es-an-cordoba",
+            "name": "Córdoba",
+            "shortName": "Córdoba",
+            "level": "province",
+            "parent": "es-an",
+            "code": "ES-14",
+            "center": {
+                "lat": 37.90086759333334,
+                "lng": -4.641063777666666
+            }
+        },
+        {
+            "id": "es-ga-acoruna",
+            "name": "Coruña, A",
+            "shortName": "A Coruña",
+            "level": "province",
+            "parent": "es-ga",
+            "code": "ES-15",
+            "center": {
+                "lat": 43.08103842988164,
+                "lng": -8.508393467455623
+            }
+        },
+        {
+            "id": "es-cm-cuenca",
+            "name": "Cuenca",
+            "shortName": "Cuenca",
+            "level": "province",
+            "parent": "es-cm",
+            "code": "ES-16",
+            "center": {
+                "lat": 39.698727988571434,
+                "lng": -2.4050496589285717
+            }
+        },
+        {
+            "id": "es-ct-girona",
+            "name": "Girona",
+            "shortName": "Girona",
+            "level": "province",
+            "parent": "es-ct",
+            "code": "ES-17",
+            "center": {
+                "lat": 41.98,
+                "lng": 2.82
+            }
+        },
+        {
+            "id": "es-an-granada",
+            "name": "Granada",
+            "shortName": "Granada",
+            "level": "province",
+            "parent": "es-an",
+            "code": "ES-18",
+            "center": {
+                "lat": 37.16362253333333,
+                "lng": -3.5398236000000005
+            }
+        },
+        {
+            "id": "es-cm-guadalajara",
+            "name": "Guadalajara",
+            "shortName": "Guadalajara",
+            "level": "province",
+            "parent": "es-cm",
+            "code": "ES-19",
+            "center": {
+                "lat": 40.79474272047619,
+                "lng": -2.9125767404761906
+            }
+        },
+        {
+            "id": "es-pv-gipuzkoa",
+            "name": "Gipuzkoa",
+            "shortName": "Gipuzkoa",
+            "level": "province",
+            "parent": "es-pv",
+            "code": "ES-20",
+            "center": {
+                "lat": 43.34406666666666,
+                "lng": -1.7667666666666666
+            }
+        },
+        {
+            "id": "es-an-huelva",
+            "name": "Huelva",
+            "shortName": "Huelva",
+            "level": "province",
+            "parent": "es-an",
+            "code": "ES-21",
+            "center": {
+                "lat": 37.275983956000005,
+                "lng": -6.8776174
+            }
+        },
+        {
+            "id": "es-ar-huesca",
+            "name": "Huesca",
+            "shortName": "Huesca",
+            "level": "province",
+            "parent": "es-ar",
+            "code": "ES-22",
+            "center": {
+                "lat": 42.28725704705882,
+                "lng": -0.20464951470588238
+            }
+        },
+        {
+            "id": "es-an-jaen",
+            "name": "Jaén",
+            "shortName": "Jaén",
+            "level": "province",
+            "parent": "es-an",
+            "code": "ES-23",
+            "center": {
+                "lat": 38.048352112380954,
+                "lng": -3.6415950142857136
+            }
+        },
+        {
+            "id": "es-cl-leon",
+            "name": "León",
+            "shortName": "León",
+            "level": "province",
+            "parent": "es-cl",
+            "code": "ES-24",
+            "center": {
+                "lat": 42.71029656462686,
+                "lng": -6.04234584219403
+            }
+        },
+        {
+            "id": "es-ct-lleida",
+            "name": "Lleida",
+            "shortName": "Lleida",
+            "level": "province",
+            "parent": "es-ct",
+            "code": "ES-25",
+            "center": {
+                "lat": 41.62,
+                "lng": 0.62
+            }
+        },
+        {
+            "id": "es-ri-larioja",
+            "name": "Rioja, La",
+            "shortName": "La Rioja",
+            "level": "province",
+            "parent": "es-ri",
+            "code": "ES-26",
+            "center": {
+                "lat": 42.468367750000006,
+                "lng": -2.530803016666667
+            }
+        },
+        {
+            "id": "es-ga-lugo",
+            "name": "Lugo",
+            "shortName": "Lugo",
+            "level": "province",
+            "parent": "es-ga",
+            "code": "ES-27",
+            "center": {
+                "lat": 43.198475008642895,
+                "lng": -7.385048449586091
+            }
+        },
+        {
+            "id": "es-md-madrid",
+            "name": "Madrid",
+            "shortName": "Madrid",
+            "level": "province",
+            "parent": "es-md",
+            "code": "ES-28",
+            "center": {
+                "lat": 40.45726880849595,
+                "lng": -3.7237898286602227
+            }
+        },
+        {
+            "id": "es-an-malaga",
+            "name": "Málaga",
+            "shortName": "Málaga",
+            "level": "province",
+            "parent": "es-an",
+            "code": "ES-29",
+            "center": {
+                "lat": 36.721084803418805,
+                "lng": -4.52467493162393
+            }
+        },
+        {
+            "id": "es-mc-murcia",
+            "name": "Murcia",
+            "shortName": "Murcia",
+            "level": "province",
+            "parent": "es-mc",
+            "code": "ES-30",
+            "center": {
+                "lat": 37.90072411736842,
+                "lng": -1.3747880436842104
+            }
+        },
+        {
+            "id": "es-nc-navarra",
+            "name": "Navarra",
+            "shortName": "Navarra",
+            "level": "province",
+            "parent": "es-nc",
+            "code": "ES-31",
+            "center": {
+                "lat": 42.087281233333336,
+                "lng": -1.7084135333333332
+            }
+        },
+        {
+            "id": "es-ga-ourense",
+            "name": "Ourense",
+            "shortName": "Ourense",
+            "level": "province",
+            "parent": "es-ga",
+            "code": "ES-32",
+            "center": {
+                "lat": 42.16109068000001,
+                "lng": -7.667090320000002
+            }
+        },
+        {
+            "id": "es-as-asturias",
+            "name": "Asturias",
+            "shortName": "Asturias",
+            "level": "province",
+            "parent": "es-as",
+            "code": "ES-33",
+            "center": {
+                "lat": 43.32321784606062,
+                "lng": -5.785160531515152
+            }
+        },
+        {
+            "id": "es-cl-palencia",
+            "name": "Palencia",
+            "shortName": "Palencia",
+            "level": "province",
+            "parent": "es-cl",
+            "code": "ES-34",
+            "center": {
+                "lat": 42.256283333333336,
+                "lng": -4.379183333333334
+            }
+        },
+        {
+            "id": "es-ga-pontevedra",
+            "name": "Pontevedra",
+            "shortName": "Pontevedra",
+            "level": "province",
+            "parent": "es-ga",
+            "code": "ES-36",
+            "center": {
+                "lat": 42.263370613888895,
+                "lng": -8.647712106944443
+            }
+        },
+        {
+            "id": "es-cl-salamanca",
+            "name": "Salamanca",
+            "shortName": "Salamanca",
+            "level": "province",
+            "parent": "es-cl",
+            "code": "ES-37",
+            "center": {
+                "lat": 40.965656800000005,
+                "lng": -5.8068325000000005
+            }
+        },
+        {
+            "id": "es-cb-cantabria",
+            "name": "Cantabria",
+            "shortName": "Cantabria",
+            "level": "province",
+            "parent": "es-cb",
+            "code": "ES-39",
+            "center": {
+                "lat": 43.320088387096796,
+                "lng": -3.8892442580645166
+            }
+        },
+        {
+            "id": "es-cl-segovia",
+            "name": "Segovia",
+            "shortName": "Segovia",
+            "level": "province",
+            "parent": "es-cl",
+            "code": "ES-40",
+            "center": {
+                "lat": 40.850323539534884,
+                "lng": -4.2000664302325585
+            }
+        },
+        {
+            "id": "es-an-sevilla",
+            "name": "Sevilla",
+            "shortName": "Sevilla",
+            "level": "province",
+            "parent": "es-an",
+            "code": "ES-41",
+            "center": {
+                "lat": 37.333538078000004,
+                "lng": -5.8394158889000005
+            }
+        },
+        {
+            "id": "es-cl-soria",
+            "name": "Soria",
+            "shortName": "Soria",
+            "level": "province",
+            "parent": "es-cl",
+            "code": "ES-42",
+            "center": {
+                "lat": 41.35124297833334,
+                "lng": -2.37661426
+            }
+        },
+        {
+            "id": "es-ct-tarragona",
+            "name": "Tarragona",
+            "shortName": "Tarragona",
+            "level": "province",
+            "parent": "es-ct",
+            "code": "ES-43",
+            "center": {
+                "lat": 41.12,
+                "lng": 1.25
+            }
+        },
+        {
+            "id": "es-ar-teruel",
+            "name": "Teruel",
+            "shortName": "Teruel",
+            "level": "province",
+            "parent": "es-ar",
+            "code": "ES-44",
+            "center": {
+                "lat": 40.78753319,
+                "lng": -0.6929504
+            }
+        },
+        {
+            "id": "es-cm-toledo",
+            "name": "Toledo",
+            "shortName": "Toledo",
+            "level": "province",
+            "parent": "es-cm",
+            "code": "ES-45",
+            "center": {
+                "lat": 39.93606456300149,
+                "lng": -4.028797265417911
+            }
+        },
+        {
+            "id": "es-vc-valencia",
+            "name": "Valencia/València",
+            "shortName": "Valencia",
+            "level": "province",
+            "parent": "es-vc",
+            "code": "ES-46",
+            "center": {
+                "lat": 38.81767296053847,
+                "lng": null
+            }
+        },
+        {
+            "id": "es-cl-valladolid",
+            "name": "Valladolid",
+            "shortName": "Valladolid",
+            "level": "province",
+            "parent": "es-cl",
+            "code": "ES-47",
+            "center": {
+                "lat": 41.54145197368421,
+                "lng": -4.897969026315789
+            }
+        },
+        {
+            "id": "es-pv-bizkaia",
+            "name": "Bizkaia",
+            "shortName": "Bizkaia",
+            "level": "province",
+            "parent": "es-pv",
+            "code": "ES-48",
+            "center": {
+                "lat": 40,
+                "lng": -3.7
+            }
+        },
+        {
+            "id": "es-cl-zamora",
+            "name": "Zamora",
+            "shortName": "Zamora",
+            "level": "province",
+            "parent": "es-cl",
+            "code": "ES-49",
+            "center": {
+                "lat": 41.94255625,
+                "lng": -6.11799375
+            }
+        },
+        {
+            "id": "es-ar-zaragoza",
+            "name": "Zaragoza",
+            "shortName": "Zaragoza",
+            "level": "province",
+            "parent": "es-ar",
+            "code": "ES-50",
+            "center": {
+                "lat": 41.607505048492676,
+                "lng": -0.9767438711034525
+            }
+        },
+        {
+            "id": "es-pv-alava",
+            "name": "Araba/Álava",
+            "shortName": "Álava",
+            "level": "province",
+            "parent": "es-pv",
+            "code": "ES-01",
+            "center": {
+                "lat": 40,
+                "lng": -3.7
+            }
+        },
+        {
+            "id": "es-cm-albacete",
+            "name": "Albacete",
+            "shortName": "Albacete",
+            "level": "province",
+            "parent": "es-cm",
+            "code": "ES-02",
+            "center": {
+                "lat": 40,
+                "lng": -3.7
+            }
+        },
+        {
+            "id": "es-vc-alicante",
+            "name": "Alicante/Alacant",
+            "shortName": "Alicante",
+            "level": "province",
+            "parent": "es-vc",
+            "code": "ES-03",
+            "center": {
+                "lat": 40,
+                "lng": -3.7
+            }
+        },
+        {
+            "id": "es-an-almeria",
+            "name": "Almería",
+            "shortName": "Almería",
+            "level": "province",
+            "parent": "es-an",
+            "code": "ES-04",
+            "center": {
+                "lat": 40,
+                "lng": -3.7
+            }
+        },
+        {
+            "id": "es-cl-avila",
+            "name": "Ávila",
+            "shortName": "Ávila",
+            "level": "province",
+            "parent": "es-cl",
+            "code": "ES-05",
+            "center": {
+                "lat": 40,
+                "lng": -3.7
+            }
+        },
+        {
+            "id": "es-ex-badajoz",
+            "name": "Badajoz",
+            "shortName": "Badajoz",
+            "level": "province",
+            "parent": "es-ex",
+            "code": "ES-06",
+            "center": {
+                "lat": 40,
+                "lng": -3.7
+            }
+        },
+        {
+            "id": "es-ib-balears",
+            "name": "Balears, Illes",
+            "shortName": "Illes Balears",
+            "level": "province",
+            "parent": "es-ib",
+            "code": "ES-07",
+            "center": {
+                "lat": 40,
+                "lng": -3.7
+            }
+        },
+        {
+            "id": "es-ct-barcelona",
+            "name": "Barcelona",
+            "shortName": "Barcelona",
+            "level": "province",
+            "parent": "es-ct",
+            "code": "ES-08",
+            "center": {
+                "lat": 41.39,
+                "lng": 2.17
+            }
+        },
+        {
+            "id": "es-cl-burgos",
+            "name": "Burgos",
+            "shortName": "Burgos",
+            "level": "province",
+            "parent": "es-cl",
+            "code": "ES-09",
+            "center": {
+                "lat": 40,
+                "lng": -3.7
+            }
+        },
+        {
+            "id": "ad",
+            "name": "Andorra",
+            "shortName": "Andorra",
+            "level": "country",
+            "parent": "global",
+            "code": "AD",
+            "center": {
+                "lat": 42.55,
+                "lng": 1.58
+            }
+        },
+        {
+            "id": "ad-andorra",
+            "name": "Andorra",
+            "shortName": "Andorra",
+            "level": "region",
+            "parent": "ad",
+            "code": "07",
+            "center": {
+                "lat": 42.55,
+                "lng": 1.58
+            }
+        },
+        {
+            "id": "gb",
+            "name": "Reino Unido",
+            "shortName": "Reino Unido",
+            "level": "country",
+            "parent": "global",
+            "code": "GB",
+            "center": {
+                "lat": 54,
+                "lng": -2
+            }
+        },
+        {
+            "id": "gb-eng",
+            "name": "Inglaterra",
+            "shortName": "Inglaterra",
+            "level": "region",
+            "parent": "gb",
+            "code": "ENG",
+            "center": {
+                "lat": 52.5,
+                "lng": -1.5
+            }
+        },
+        {
+            "id": "gb-eng-london",
+            "name": "Londres",
+            "shortName": "Londres",
+            "level": "province",
+            "parent": "gb-eng",
+            "code": "LND",
+            "center": {
+                "lat": 51.507,
+                "lng": -0.128
+            }
+        },
+        {
+            "id": "us",
+            "name": "Estados Unidos",
+            "shortName": "EE. UU.",
+            "level": "country",
+            "parent": "global",
+            "code": "US",
+            "center": {
+                "lat": 39,
+                "lng": -98
+            }
+        },
+        {
+            "id": "us-ca",
+            "name": "California",
+            "shortName": "California",
+            "level": "region",
+            "parent": "us",
+            "code": "CA",
+            "center": {
+                "lat": 37,
+                "lng": -120
+            }
+        }
+    ]
+}
