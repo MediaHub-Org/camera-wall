@@ -1,7 +1,7 @@
 # Agent notes — Camera Wall
 
 Read this first, then [`README.md`](README.md). Open work is in the AgenticHub
-central roadmap; [`docs/agent/HANDOFF.md`](docs/agent/HANDOFF.md) is archive. If
+central roadmap; `docs/agent/` was retired (git history keeps it). If
 this file and the code disagree, the code wins.
 
 ## What this repo is
