@@ -1,8 +1,8 @@
 # Agent notes — Camera Wall
 
-Read this first, then [`README.md`](README.md) and
-[`docs/agent/HANDOFF.md`](docs/agent/HANDOFF.md). If this file and the code
-disagree, the code wins.
+Read this first, then [`README.md`](README.md). Open work is in the AgenticHub
+central roadmap; [`docs/agent/HANDOFF.md`](docs/agent/HANDOFF.md) is archive. If
+this file and the code disagree, the code wins.
 
 ## What this repo is
 
@@ -110,6 +110,5 @@ municipality`; every node has `id`, `name`, `level`, `parent`, optional
 
 ## Session continuity
 
-- Update [`docs/agent/HANDOFF.md`](docs/agent/HANDOFF.md) before finishing.
-- Append to [`docs/agent/JOURNAL.md`](docs/agent/JOURNAL.md), newest first.
+- Open work goes to the AgenticHub central roadmap; the local handoff/journal are archive.
 - Leave the working tree where `pnpm test` passes.
