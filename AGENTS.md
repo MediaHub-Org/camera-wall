@@ -1,5 +1,7 @@
 # Agent notes — Camera Wall
 
+Engineering standard: follow [STANDARDS.md](https://github.com/David7ce/AgenticHub/blob/main/STANDARDS.md); the rules in this file add to it.
+
 Read this first, then [`README.md`](README.md). Open work is in the AgenticHub
 central roadmap; `docs/agent/` was retired (git history keeps it). If
 this file and the code disagree, the code wins.
